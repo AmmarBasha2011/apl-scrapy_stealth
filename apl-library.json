@@ -1,20 +1,20 @@
 {
-  "name": "scrapy_stealth",
-  "package": "scrapy-stealth",
-  "version": "1.0.0",
-  "title": "مكتبة scrapy_stealth — مكتبة scrapy_stealth للغة APL للغة APL",
-  "description": "مكتبة scrapy_stealth للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_stealth.",
-  "entry": "scrapy_stealth_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "scrapy-stealth"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "scrapy_stealth"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_stealth"
+ "name": "scrapy_stealth",
+ "package": "scrapy-stealth",
+ "version": "1.0.0",
+ "title": "مكتبة scrapy_stealth للغة APL",
+ "description": "مكتبة scrapy_stealth للغة APL. كلمات عربية للغة APL تلف حزمة scrapy_stealth.",
+ "entry": "scrapy_stealth_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "scrapy-stealth"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "scrapy_stealth"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-scrapy_stealth"
 }
